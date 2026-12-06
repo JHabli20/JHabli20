@@ -39,7 +39,7 @@ My production code is private, so these are small, original projects I wrote for
 
 - **[llm-judge-eval-harness](https://github.com/JHabli20/llm-judge-eval-harness)**: scores chatbot replies with a second model, compares to a saved baseline and fails the build when quality drops.
 - **[multilingual-chatbot-starter](https://github.com/JHabli20/multilingual-chatbot-starter)**: answers in the customer's language from a knowledge base, flags hot leads and hands unknown questions to a person.
-- **[ai-video-pipeline-skeleton](https://github.com/JHabli20/ai-video-pipeline-skeleton)**: a script-to-video-to-schedule pipeline with a queue, retries, resumable runs and quality gates, with the model calls stubbed.
+- **[ai-video-pipeline-skeleton](https://github.com/JHabli20/ai-video-pipeline-skeleton)**: how my automated video engine works, with example videos of what it produces and a small code illustration of the engineering underneath.
 - **[Projects](https://github.com/JHabli20/Projects)**: security labs and a capstone, including a SOC-as-a-Service lab.
 
 <details>
