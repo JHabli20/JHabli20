@@ -59,10 +59,10 @@ Small, original projects I wrote for this page, with synthetic data.
 
 | Project | What it is |
 |---|---|
-| [**llm-judge-eval-harness**](https://github.com/JHabli20/llm-judge-eval-harness) | Scores chatbot replies with a second model, compares to a saved baseline and fails the build when quality drops. |
-| [**multilingual-chatbot-starter**](https://github.com/JHabli20/multilingual-chatbot-starter) | Answers in the customer's language from a knowledge base, flags hot leads and hands unknown questions to a person. |
+| [**chatbot-quality-gate**](https://github.com/JHabli20/chatbot-quality-gate) | Scores chatbot replies with a second model, compares to a saved baseline and fails the build when quality drops. |
+| [**multilingual-support-bot**](https://github.com/JHabli20/multilingual-support-bot) | Answers in the customer's language from a knowledge base, flags hot leads and hands unknown questions to a person. |
 | [**ai-video-engine**](https://github.com/JHabli20/ai-video-engine) | How my automated video engine works, with example videos and a small working illustration of the engineering underneath. |
-| [**security-labs**](https://github.com/JHabli20/security-labs) | A SOC-as-a-Service lab, a segmented hotel network and a blockchain medical-records capstone. |
+| [**cybersecurity-projects**](https://github.com/JHabli20/cybersecurity-projects) | A SOC-as-a-Service lab, a segmented hotel network and a blockchain medical-records capstone. |
 
 ## What I work with
 
