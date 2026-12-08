@@ -48,8 +48,7 @@ Four apps built end to end at Devign LLC. The screenshots show demo data.
 
 ## How I build with AI
 
-- I measure model output. A second model grades every reply of a recruitment chatbot each hour, and a saved set of test conversations has to pass before each release.
-- I compare the bot with the real source system on a schedule, so answers cannot drift from the facts.
+- I compare my chatbots with the real source system on a schedule, so answers cannot drift from the facts.
 - I track and cut model cost. I tested the models behind a product on real customer data and edge cases, then moved it to a cheaper one without losing quality.
 - Every deploy has a rollback plan, and an independent check runs before anything is called done.
 
@@ -59,7 +58,6 @@ Small, original projects I wrote for this page, with synthetic data.
 
 | Project | What it is |
 |---|---|
-| [**chatbot-quality-gate**](https://github.com/JHabli20/chatbot-quality-gate) | Scores chatbot replies with a second model, compares to a saved baseline and fails the build when quality drops. |
 | [**multilingual-support-bot**](https://github.com/JHabli20/multilingual-support-bot) | Answers in the customer's language from a knowledge base, flags hot leads and hands unknown questions to a person. |
 | [**ai-video-engine**](https://github.com/JHabli20/ai-video-engine) | How my automated video engine works, with example videos and a small working illustration of the engineering underneath. |
 | [**cybersecurity-projects**](https://github.com/JHabli20/cybersecurity-projects) | A SOC-as-a-Service lab, a segmented hotel network and a blockchain medical-records capstone. |
