@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Jad Habli, AI engineer" width="100%">
 </p>
 
-I'm an AI engineer. I build AI agents and automations that run real business work: multilingual chat agents that recruit creators, an engine that makes and posts about 20 videos a day, and the apps around them. I take each one from the first customer call to production.
+I'm an AI engineer. I build AI agents and automations that run real business work: multilingual chat agents that recruit creators, a lead pipeline that feeds the sales team, an engine that makes and posts about 20 videos a day, and the apps around them. I take each one from the first customer call to production.
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/jad-habli/) · [Email](mailto:Jhabli_2001@hotmail.com)
 
@@ -19,15 +19,20 @@ I'm an AI engineer. I build AI agents and automations that run real business wor
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/JHabli20/ai-recruitment-automation"><img src="assets/ai-recruitment.webp" alt="AI agents sorting creator chats in many languages"></a><br>
       <b><a href="https://github.com/JHabli20/ai-recruitment-automation">AI Recruitment Automation</a></b><br>
       <sub>AI chat agents that recruit creators in 10+ markets and their languages, day and night. I replaced ManyChat with an inbox I built, and cut the AI bill from $1,400 to about $50 a month.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/JHabli20/ai-video-engine"><img src="assets/ai-video.webp" alt="Three example videos from the video engine"></a><br>
       <b><a href="https://github.com/JHabli20/ai-video-engine">AI Video Engine</a></b><br>
       <sub>Researches topics, writes scripts, makes AI presenter, cartoon and screen-recording videos, checks them and posts about 20 a day to TikTok, Instagram, Facebook and YouTube.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/JHabli20/automated-lead-generation-crm"><img src="assets/lead-gen.webp" alt="Leads flowing from a map through a cleaning funnel into a sales board"></a><br>
+      <b><a href="https://github.com/JHabli20/automated-lead-generation-crm">Automated Lead Generation</a></b><br>
+      <sub>Apollo and my own Google Maps scraper feed thousands of cleaned leads into an internal CRM I built, so the sales team only calls and never calls the same business twice.</sub>
     </td>
   </tr>
 </table>
