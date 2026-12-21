@@ -19,50 +19,26 @@ I'm an AI engineer. I build AI agents and automations that run real business wor
 
 <table>
   <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/JHabli20/ai-recruitment-automation"><img src="assets/ai-recruitment.webp" alt="AI agents sorting creator chats in many languages"></a><br>
-      <b><a href="https://github.com/JHabli20/ai-recruitment-automation">AI Recruitment Automation</a></b><br>
-      <sub>AI chat agents that recruit creators in 10+ markets and their languages, day and night. I replaced ManyChat with an inbox I built, and cut the AI bill from $1,400 to about $50 a month.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/JHabli20/ai-video-engine"><img src="assets/ai-video.webp" alt="Three example videos from the video engine"></a><br>
-      <b><a href="https://github.com/JHabli20/ai-video-engine">AI Video Engine</a></b><br>
-      <sub>Researches topics, writes scripts, makes AI presenter, cartoon and screen-recording videos, checks them and posts about 20 a day to TikTok, Instagram, Facebook and YouTube.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/JHabli20/automated-lead-generation-crm"><img src="assets/lead-gen.webp" alt="Leads flowing from a map through a cleaning funnel into a sales board"></a><br>
-      <b><a href="https://github.com/JHabli20/automated-lead-generation-crm">Automated Lead Generation</a></b><br>
-      <sub>Apollo and my own Google Maps scraper feed thousands of cleaned leads into an internal CRM I built, so the sales team only calls and never calls the same business twice.</sub>
-    </td>
+    <td width="50%" align="center"><a href="https://github.com/JHabli20/ai-recruitment-automation"><img src="assets/card-ai-recruitment.webp" alt="AI Recruitment Automation: AI chat agents that recruit creators in 10+ markets. Monthly AI bill from $1,400 to $50."></a></td>
+    <td width="50%" align="center"><a href="https://github.com/JHabli20/automated-lead-generation-crm"><img src="assets/card-lead-gen.webp" alt="Automated Lead Generation: Apollo and my own Google Maps scraper feed thousands of cleaned leads into an internal CRM."></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="https://github.com/JHabli20/ai-video-engine"><img src="assets/card-ai-video-wide.webp" alt="AI Video Engine: about 20 videos a day on 4 platforms, plus AI ad films made with Seedance."></a></td>
   </tr>
 </table>
 
 ## Apps I built and ship
 
-The products these automations serve. Four apps built end to end at Devign LLC, live in the App Store and Google Play. The screenshots show demo data.
+The products these automations serve. Four apps built end to end at Devign LLC, live in the App Store and Google Play. Screens show demo data.
 
 <table>
   <tr>
-    <td width="25%" align="center" valign="top">
-      <a href="https://github.com/JHabli20/cn-creator-app"><img src="assets/app-cn.webp" alt="CN Creator App screen"></a><br>
-      <b><a href="https://github.com/JHabli20/cn-creator-app">CN Creator App</a></b><br>
-      <sub>Agency management for TikTok LIVE, used by 60+ agencies. Roles, pay rules, billing on Apple, Google and Stripe, an AI coach, 27 languages.</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="https://github.com/JHabli20/muzahim"><img src="assets/app-muzahim.webp" alt="Muzahim screen"></a><br>
-      <b><a href="https://github.com/JHabli20/muzahim">Muzahim</a></b><br>
-      <sub>Arabic-first app and website for a creator agency in Cairo, with a safe release process.</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="https://github.com/JHabli20/powermena"><img src="assets/app-powermena.webp" alt="Powermena screen"></a><br>
-      <b><a href="https://github.com/JHabli20/powermena">Powermena</a></b><br>
-      <sub>Creator and owner screens, reports, appeals and the store releases for a creator agency.</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="https://github.com/JHabli20/trendwave"><img src="assets/app-trendwave.webp" alt="TrendWave screen"></a><br>
-      <b><a href="https://github.com/JHabli20/trendwave">TrendWave</a></b><br>
-      <sub>From requirements to launch, in English, Arabic and French.</sub>
-    </td>
+    <td width="50%" align="center"><a href="https://github.com/JHabli20/cn-creator-app"><img src="assets/card-app-cn.webp" alt="CN Creator App: agency management for TikTok LIVE agencies, 60+ agencies, 27 languages."></a></td>
+    <td width="50%" align="center"><a href="https://github.com/JHabli20/muzahim"><img src="assets/card-app-muzahim.webp" alt="Muzahim: Arabic-first app and website for a creator agency in Cairo."></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/JHabli20/powermena"><img src="assets/card-app-powermena.webp" alt="Powermena: creator, agent and owner app for a TikTok LIVE agency."></a></td>
+    <td width="50%" align="center"><a href="https://github.com/JHabli20/trendwave"><img src="assets/card-app-trendwave.webp" alt="TrendWave: branded agency app in English, Arabic and French."></a></td>
   </tr>
 </table>
 
