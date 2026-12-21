@@ -41,7 +41,7 @@ The products these automations serve. Four apps built end to end at Devign LLC, 
     <td width="25%" align="center" valign="top">
       <a href="https://github.com/JHabli20/cn-creator-app"><img src="assets/app-cn.webp" alt="CN Creator App screen"></a><br>
       <b><a href="https://github.com/JHabli20/cn-creator-app">CN Creator App</a></b><br>
-      <sub>Agency management for TikTok LIVE. Roles, pay rules, billing on Apple, Google and Stripe, an AI coach, 27 languages.</sub>
+      <sub>Agency management for TikTok LIVE, used by 60+ agencies. Roles, pay rules, billing on Apple, Google and Stripe, an AI coach, 27 languages.</sub>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://github.com/JHabli20/muzahim"><img src="assets/app-muzahim.webp" alt="Muzahim screen"></a><br>
